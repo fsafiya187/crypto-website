@@ -14,7 +14,7 @@ A modern DeFi platform website template showcasing multi-blockchain earning and 
 
 ## Demo
 
-[Live Demo](#)  
+[Live Demo](https://fsafiya187.github.io/crypto-website/)  
 
 
 ## Technologies Used 
